@@ -24,10 +24,6 @@ The workflow automatically initializes, plans, and applies Terraform configurati
 3. AWS creates an EC2 instance with Nginx  
 4. Output:  
 http://<public-ip>
-
-yaml
-Копировать код
-
 ---
 
 ## 🛠️ Setup
