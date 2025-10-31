@@ -38,4 +38,4 @@ http://<public-ip>
 
 ## 🧹 Clean Up
 ```bash
-terraform destroy -auto-approve
+terraform destroy 
